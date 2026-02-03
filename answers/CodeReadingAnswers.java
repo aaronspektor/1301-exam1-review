@@ -12,7 +12,7 @@ public class CodeReadingAnswers {
          * System.out.println(a / b);
          * 
          * Answer:
-         * int a is being saved to 7, int b is being saved to a double 2, so it turns
+         * int a is being saved to 7, double b is being saved to a double 2, so it turns
          * into 2.0
          * When we do a / b, since b is a double, the result will be a double division
          * So 7 / 2.0 = 3.5, so it prints 3.5
